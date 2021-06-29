@@ -4,6 +4,8 @@
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-common/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-common/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-common/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -15,6 +17,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-server/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-server/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-server/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-server/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -26,6 +30,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -37,6 +43,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -48,6 +56,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -59,6 +69,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -70,6 +82,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -81,6 +95,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -92,6 +108,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -103,6 +121,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -114,6 +134,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-federation/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-federation/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -125,6 +147,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -136,6 +160,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -147,6 +173,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -158,6 +186,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -169,6 +199,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -180,6 +212,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -191,6 +225,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -202,6 +238,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -213,6 +251,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -224,6 +264,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -235,6 +277,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -246,6 +290,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -257,6 +303,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -268,6 +316,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -279,6 +329,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -290,6 +342,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -301,6 +355,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -312,6 +368,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-top/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-top/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-top/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-top/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -323,6 +381,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -334,6 +394,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -345,6 +407,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -356,6 +420,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -367,6 +433,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -378,6 +446,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -389,6 +459,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -400,6 +472,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq//commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq//commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq//commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq//commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq//commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -413,6 +487,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-common/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-common/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-common/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -424,6 +500,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-server/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-server/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-server/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-server/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -435,6 +513,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -446,6 +526,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -457,6 +539,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -468,6 +552,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -479,6 +565,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -490,6 +578,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -501,6 +591,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -512,6 +604,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -523,6 +617,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-federation/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-federation/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -534,6 +630,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -545,6 +643,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -556,6 +656,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -567,6 +669,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -578,6 +682,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -589,6 +695,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -600,6 +708,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -611,6 +721,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -622,6 +734,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -633,6 +747,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -644,6 +760,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -655,6 +773,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -666,6 +786,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -677,6 +799,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -688,6 +812,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -699,6 +825,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -710,6 +838,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -721,6 +851,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-top/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-top/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-top/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-top/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -732,6 +864,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -743,6 +877,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -754,6 +890,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -765,6 +903,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -776,6 +916,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -787,6 +929,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -798,6 +942,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b34ed2a170830dfa72924dca931af9d68d301a80))
@@ -809,6 +955,8 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq//commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
+* Use bazel-erlang 1.0.0 ([`3d72c4aa6`](https://github.com/rabbitmq//commit/3d72c4aa600019a1caee6e19b905f48e233b0311))
 * Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`5399a9c57`](https://github.com/rabbitmq//commit/5399a9c5792edfbfd5699300aa5a5822577d684f))
 * Reduce priority_queue_SUITE to single node tests ([`a3b55ea90`](https://github.com/rabbitmq//commit/a3b55ea90c6b8c5777e020a8998f5175dcdb6ee0))
 * Ignore *.lock files ([`b34ed2a17`](https://github.com/rabbitmq//commit/b34ed2a170830dfa72924dca931af9d68d301a80))
