@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-common/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-common/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -45,6 +46,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-server/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-server/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-server/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -86,6 +88,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -127,6 +130,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -168,6 +172,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -209,6 +214,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -250,6 +256,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -291,6 +298,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -332,6 +340,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -373,6 +382,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -414,6 +424,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -455,6 +466,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -496,6 +508,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -537,6 +550,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -578,6 +592,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -619,6 +634,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -660,6 +676,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -701,6 +718,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -742,6 +760,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -783,6 +802,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -824,6 +844,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -865,6 +886,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -906,6 +928,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -947,6 +970,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -988,6 +1012,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1029,6 +1054,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1070,6 +1096,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1111,6 +1138,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1152,6 +1180,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1193,6 +1222,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1234,6 +1264,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-top/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-top/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-top/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1275,6 +1306,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1316,6 +1348,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1357,6 +1390,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1398,6 +1432,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1439,6 +1474,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1480,6 +1516,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1521,6 +1558,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1562,6 +1600,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq//commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq//commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq//commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq//commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -1605,6 +1644,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-common/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-common/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -2411,6 +2451,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-server/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-server/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-server/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -3217,6 +3258,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -4023,6 +4065,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -4829,6 +4872,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -5635,6 +5679,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -6441,6 +6486,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -7247,6 +7293,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -8053,6 +8100,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -8859,6 +8907,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -9665,6 +9714,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -10471,6 +10521,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -11277,6 +11328,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -12083,6 +12135,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -12889,6 +12942,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -13695,6 +13749,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -14501,6 +14556,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -15307,6 +15363,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -16113,6 +16170,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -16919,6 +16977,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -17725,6 +17784,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -18531,6 +18591,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -19337,6 +19398,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -20143,6 +20205,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -20949,6 +21012,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -21755,6 +21819,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -22561,6 +22626,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -23367,6 +23433,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -24173,6 +24240,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -24979,6 +25047,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -25785,6 +25854,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-top/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-top/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-top/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -26591,6 +26661,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -27397,6 +27468,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -28203,6 +28275,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -29009,6 +29082,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -29815,6 +29889,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -30621,6 +30696,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -31427,6 +31503,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
@@ -32233,6 +32310,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Use ra 2.0.0 from hex.pm ([`f312992dc`](https://github.com/rabbitmq//commit/f312992dca11a55c7710e4a6cd4a091e298d56ed))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq//commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
 * Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq//commit/3667466b82f04503d4a67e6578647676152e3511))
 * Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq//commit/b76fe161008c94d51361f896d01eac403900a734))
