@@ -4,6 +4,12 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-common/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-common/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-common/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-common/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -39,6 +45,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-server/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-server/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-server/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-server/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -74,6 +86,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -109,6 +127,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -144,6 +168,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -179,6 +209,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -214,6 +250,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -249,6 +291,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -284,6 +332,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -319,6 +373,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -354,6 +414,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-federation/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-federation/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -389,6 +455,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -424,6 +496,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -459,6 +537,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -494,6 +578,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -529,6 +619,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -564,6 +660,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -599,6 +701,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -634,6 +742,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -669,6 +783,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -704,6 +824,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -739,6 +865,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -774,6 +906,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -809,6 +947,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -844,6 +988,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -879,6 +1029,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -914,6 +1070,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -949,6 +1111,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -984,6 +1152,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stream/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stream/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stream/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1019,6 +1193,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1054,6 +1234,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-top/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-top/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-top/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-top/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-top/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-top/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-top/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1089,6 +1275,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1124,6 +1316,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1159,6 +1357,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1194,6 +1398,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1229,6 +1439,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1264,6 +1480,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1299,6 +1521,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1334,6 +1562,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq//commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq//commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq//commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq//commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq//commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq//commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq//commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq//commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -1371,6 +1605,12 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-common/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-common/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-common/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-common/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -2171,6 +2411,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-server/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-server/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-server/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-server/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -2971,6 +3217,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -3771,6 +4023,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -4571,6 +4829,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -5371,6 +5635,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -6171,6 +6441,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -6971,6 +7247,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -7771,6 +8053,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -8571,6 +8859,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -9371,6 +9665,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-federation/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-federation/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -10171,6 +10471,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -10971,6 +11277,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -11771,6 +12083,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -12571,6 +12889,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -13371,6 +13695,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -14171,6 +14501,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -14971,6 +15307,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -15771,6 +16113,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -16571,6 +16919,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -17371,6 +17725,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -18171,6 +18531,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -18971,6 +19337,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -19771,6 +20143,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -20571,6 +20949,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -21371,6 +21755,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -22171,6 +22561,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -22971,6 +23367,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -23771,6 +24173,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stream/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stream/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stream/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -24571,6 +24979,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -25371,6 +25785,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-top/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-top/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-top/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-top/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-top/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-top/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-top/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -26171,6 +26591,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -26971,6 +27397,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -27771,6 +28203,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -28571,6 +29009,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -29371,6 +29815,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -30171,6 +30621,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -30971,6 +31427,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
@@ -31771,6 +32233,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`0bae90cdc`](https://github.com/rabbitmq//commit/0bae90cdcdcc704b03d80cd80593498e4b8c40a6))
+* Merge pull request #3137 from rabbitmq/faster-binding-recovery ([`3667466b8`](https://github.com/rabbitmq//commit/3667466b82f04503d4a67e6578647676152e3511))
+* Mixed version testing skip updates ([`b76fe1610`](https://github.com/rabbitmq//commit/b76fe161008c94d51361f896d01eac403900a734))
+* Merge pull request #3136 from rabbitmq/global-gauges ([`3c9b8b1ff`](https://github.com/rabbitmq//commit/3c9b8b1ff08da49e34dbfdf716596ca34085e952))
+* Use bazel-erlang 1.0.0 ([`0e4a14b72`](https://github.com/rabbitmq//commit/0e4a14b7249f2097e95d6531922db3f9e7be725c))
+* Merge pull request #3156 from rabbitmq/rabbitmq-server-3155 ([`9f4bc036e`](https://github.com/rabbitmq//commit/9f4bc036e4d13d482f15a1911521c317a19b190d))
 * Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq//commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
 * Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq//commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
