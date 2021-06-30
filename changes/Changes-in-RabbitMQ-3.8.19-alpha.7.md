@@ -4,6 +4,7 @@
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-common/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -19,6 +20,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-server/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-server/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-server/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-server/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -34,6 +36,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -49,6 +52,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -64,6 +68,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -79,6 +84,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -94,6 +100,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -109,6 +116,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -124,6 +132,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -139,6 +148,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -154,6 +164,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -169,6 +180,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -184,6 +196,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -199,6 +212,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -214,6 +228,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -229,6 +244,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -244,6 +260,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -259,6 +276,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -274,6 +292,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -289,6 +308,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -304,6 +324,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -319,6 +340,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -334,6 +356,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -349,6 +372,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -364,6 +388,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -379,6 +404,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -394,6 +420,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -409,6 +436,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -424,6 +452,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-top/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-top/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-top/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-top/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -439,6 +468,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -454,6 +484,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -469,6 +500,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -484,6 +516,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -499,6 +532,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -514,6 +548,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -529,6 +564,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -544,6 +580,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq//commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq//commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq//commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq//commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -561,6 +598,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-common/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -576,6 +614,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-server/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-server/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-server/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-server/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -591,6 +630,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -606,6 +646,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -621,6 +662,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -636,6 +678,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -651,6 +694,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -666,6 +710,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -681,6 +726,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -696,6 +742,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -711,6 +758,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -726,6 +774,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -741,6 +790,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -756,6 +806,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -771,6 +822,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -786,6 +838,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -801,6 +854,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -816,6 +870,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -831,6 +886,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -846,6 +902,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -861,6 +918,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -876,6 +934,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -891,6 +950,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -906,6 +966,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -921,6 +982,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -936,6 +998,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -951,6 +1014,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -966,6 +1030,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -981,6 +1046,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-top/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-top/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-top/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-top/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -996,6 +1062,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1011,6 +1078,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1026,6 +1094,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1041,6 +1110,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1056,6 +1126,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1071,6 +1142,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1086,6 +1158,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
@@ -1101,6 +1174,7 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq//commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq//commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq//commit/115136b5ae60964516c7bbed96f721425b933735))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`d1ebb92c8`](https://github.com/rabbitmq//commit/d1ebb92c8393f937458bb42ec1f32bbc9085838b))
