@@ -4,6 +4,11 @@
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-common/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-common/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-common/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-common/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-common/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-common/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -12,6 +17,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-server/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-server/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-server/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-server/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-server/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-server/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-server/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -20,6 +30,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -28,6 +43,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -36,6 +56,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -44,6 +69,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -52,6 +82,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -60,6 +95,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -68,6 +108,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -76,6 +121,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -84,6 +134,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-federation/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-federation/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -92,6 +147,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -100,6 +160,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -108,6 +173,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -116,6 +186,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -124,6 +199,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -132,6 +212,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -140,6 +225,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -148,6 +238,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -156,6 +251,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -164,6 +264,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -172,6 +277,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -180,6 +290,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -188,6 +303,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -196,6 +316,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-sharding/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -204,6 +329,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-shovel/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -212,6 +342,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -220,6 +355,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -228,6 +368,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stream/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stream/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stream/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stream/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -236,6 +381,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -244,6 +394,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-top/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-top/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-top/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-top/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-top/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-top/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-top/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -252,6 +407,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -260,6 +420,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -268,6 +433,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -276,6 +446,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -284,6 +459,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -292,6 +472,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -300,6 +485,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -308,6 +498,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq//commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq//commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq//commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq//commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq//commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq//commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq//commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -318,6 +513,11 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-common/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-common/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-common/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-common/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-common/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-common/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -1129,6 +1329,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-server/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-server/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-server/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-server/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-server/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-server/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-server/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -1940,6 +2145,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -2751,6 +2961,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -3562,6 +3777,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -4373,6 +4593,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -5184,6 +5409,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -5995,6 +6225,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -6806,6 +7041,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -7617,6 +7857,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -8428,6 +8673,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-federation/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-federation/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -9239,6 +9489,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -10050,6 +10305,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -10861,6 +11121,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -11672,6 +11937,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -12483,6 +12753,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -13294,6 +13569,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -14105,6 +14385,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -14916,6 +15201,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -15727,6 +16017,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -16538,6 +16833,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -17349,6 +17649,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -18160,6 +18465,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -18971,6 +19281,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -19782,6 +20097,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-sharding/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -20593,6 +20913,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-shovel/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -21404,6 +21729,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -22215,6 +22545,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -23026,6 +23361,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stream/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stream/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stream/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stream/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -23837,6 +24177,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -24648,6 +24993,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-top/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-top/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-top/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-top/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-top/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-top/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-top/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -25459,6 +25809,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -26270,6 +26625,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -27081,6 +27441,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -27892,6 +28257,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -28703,6 +29073,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -29514,6 +29889,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -30325,6 +30705,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
@@ -31136,6 +31521,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
+* Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq//commit/7404ba509aee9333d8561626404147744852a81b))
+* Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq//commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`23348d3ff`](https://github.com/rabbitmq//commit/23348d3ff8f101dce5d321c91ed84a8db87353c4))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`6058ff713`](https://github.com/rabbitmq//commit/6058ff713578c52578244affc6e12f2b48d2c817))
 * Skip additional quorum_queue_SUITE cases under mixed versions ([`e319606b3`](https://github.com/rabbitmq//commit/e319606b31b8f2332f9fb421ef9afc0643e4b7b4))
 * Reduce test case flakyness in quorum_queue_SUITE ([`b20b04513`](https://github.com/rabbitmq//commit/b20b04513a814937f3be5b687cf15a9f47ef2d8e))
 * Introduce dynamic wait in parts of the quorum_queue_SUITE ([`d50c8b9fc`](https://github.com/rabbitmq//commit/d50c8b9fccf0955dceeb49ef00aa0ffefb81fdad))
