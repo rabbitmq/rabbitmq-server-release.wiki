@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-common/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -17,6 +18,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-server/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-server/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -30,6 +32,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -43,6 +46,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -56,6 +60,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -69,6 +74,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -82,6 +88,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -95,6 +102,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -108,6 +116,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -121,6 +130,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -134,6 +144,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -147,6 +158,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -160,6 +172,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -173,6 +186,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -186,6 +200,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -199,6 +214,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -212,6 +228,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -225,6 +242,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -238,6 +256,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -251,6 +270,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -264,6 +284,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -277,6 +298,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -290,6 +312,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -303,6 +326,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -316,6 +340,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -329,6 +354,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -342,6 +368,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -355,6 +382,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -368,6 +396,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -381,6 +410,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -394,6 +424,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-top/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-top/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-top/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -407,6 +438,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -420,6 +452,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -433,6 +466,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -446,6 +480,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -459,6 +494,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -472,6 +508,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -485,6 +522,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -498,6 +536,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq//commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq//commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq//commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -513,6 +552,7 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-common/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -1329,6 +1369,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-server/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-server/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -2145,6 +2186,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -2961,6 +3003,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -3777,6 +3820,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -4593,6 +4637,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -5409,6 +5454,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -6225,6 +6271,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -7041,6 +7088,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -7857,6 +7905,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -8673,6 +8722,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -9489,6 +9539,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -10305,6 +10356,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -11121,6 +11173,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -11937,6 +11990,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -12753,6 +12807,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -13569,6 +13624,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -14385,6 +14441,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -15201,6 +15258,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -16017,6 +16075,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -16833,6 +16892,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -17649,6 +17709,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -18465,6 +18526,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -19281,6 +19343,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -20097,6 +20160,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -20913,6 +20977,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -21729,6 +21794,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -22545,6 +22611,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -23361,6 +23428,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -24177,6 +24245,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -24993,6 +25062,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-top/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-top/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-top/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -25809,6 +25879,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -26625,6 +26696,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -27441,6 +27513,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -28257,6 +28330,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -29073,6 +29147,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -29889,6 +29964,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -30705,6 +30781,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
@@ -31521,6 +31598,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq//commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
 * Remove useless ensure_stats_timer calls ([`7404ba509`](https://github.com/rabbitmq//commit/7404ba509aee9333d8561626404147744852a81b))
 * Log at debug level when state machine terminates ([`3391a6db3`](https://github.com/rabbitmq//commit/3391a6db36b854a04e031a50adb40b6cde4556c9))
