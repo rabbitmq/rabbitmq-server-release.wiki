@@ -4,6 +4,14 @@
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-common/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-common/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-common/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-common/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-common/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-common/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-common/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-common/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-common/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -20,6 +28,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-server/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-server/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-server/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-server/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-server/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-server/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-server/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-server/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-server/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-server/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -36,6 +52,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -52,6 +76,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -68,6 +100,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -84,6 +124,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -100,6 +148,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -116,6 +172,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -132,6 +196,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -148,6 +220,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -164,6 +244,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-federation/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-federation/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-federation/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -180,6 +268,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -196,6 +292,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -212,6 +316,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -228,6 +340,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -244,6 +364,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -260,6 +388,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -276,6 +412,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -292,6 +436,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -308,6 +460,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -324,6 +484,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -340,6 +508,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -356,6 +532,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -372,6 +556,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -388,6 +580,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-sharding/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -404,6 +604,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-shovel/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -420,6 +628,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -436,6 +652,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-stomp/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -452,6 +676,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-top/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-top/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-top/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-top/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-top/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-top/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-top/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-top/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-top/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-top/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-top/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -468,6 +700,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-tracing/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -484,6 +724,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -500,6 +748,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -516,6 +772,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -532,6 +796,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -548,6 +820,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -564,6 +844,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -580,6 +868,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq//commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq//commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq//commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq//commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq//commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq//commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq//commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq//commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq//commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq//commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq//commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -598,6 +894,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-common/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-common/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-common/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-common/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-common/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-common/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-common/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-common/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-common/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -614,6 +918,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-server/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-server/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-server/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-server/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-server/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-server/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-server/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-server/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-server/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-server/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -630,6 +942,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -646,6 +966,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -662,6 +990,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -678,6 +1014,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -694,6 +1038,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -710,6 +1062,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -726,6 +1086,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -742,6 +1110,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -758,6 +1134,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-federation/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-federation/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-federation/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -774,6 +1158,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -790,6 +1182,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -806,6 +1206,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -822,6 +1230,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -838,6 +1254,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -854,6 +1278,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -870,6 +1302,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -886,6 +1326,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -902,6 +1350,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -918,6 +1374,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -934,6 +1398,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -950,6 +1422,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -966,6 +1446,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -982,6 +1470,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-sharding/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -998,6 +1494,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-shovel/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1014,6 +1518,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1030,6 +1542,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-stomp/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1046,6 +1566,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-top/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-top/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-top/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-top/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-top/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-top/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-top/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-top/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-top/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-top/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-top/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1062,6 +1590,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-tracing/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1078,6 +1614,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1094,6 +1638,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1110,6 +1662,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1126,6 +1686,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1142,6 +1710,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1158,6 +1734,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/115136b5ae60964516c7bbed96f721425b933735))
@@ -1174,6 +1758,14 @@ Commits since `v3.8.18`:
 
 Commits since `v3.8.18`:
 
+* Drop a few exclusive terms still present in man pages ([`960b0f3f8`](https://github.com/rabbitmq//commit/960b0f3f825c972d7aa05f3ccc1acfaf1b388e84))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`9751c7f7b`](https://github.com/rabbitmq//commit/9751c7f7b897a5b7b3926cad1093ae882959afb5))
+* Merge pull request #3166 from bogdando/fix_ocf_ra ([`48c05a596`](https://github.com/rabbitmq//commit/48c05a5961626eaa58274eeb6be4253f45340112))
+* Merge pull request #3167 from rabbitmq/mk-duplicate-shovels-imported-from-definitions ([`d596582a2`](https://github.com/rabbitmq//commit/d596582a24ea5ccb8d68457b68b2f03c55867e48))
+* Only export RABBITMQ_NODE_PORT when it is not the default ([`ca981893f`](https://github.com/rabbitmq//commit/ca981893f114c2926078854c5df59165609047a5))
+* Stop logging unblock client access unconditionally ([`4c981497b`](https://github.com/rabbitmq//commit/4c981497b55bf238a2f7a42c8e377e0787ca3446))
+* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`2116b37f5`](https://github.com/rabbitmq//commit/2116b37f5342e1b150f226b59c299544b0d628b3))
+* Merge pull request #3163 from rabbitmq/mk-epmd-starter-loop-timeout ([`0d5069c06`](https://github.com/rabbitmq//commit/0d5069c06e44b8e2b95455dcc8dec309523a1766))
 * Mixed version testing skip updates ([`39902cc76`](https://github.com/rabbitmq//commit/39902cc7655522e1fc401f07b91bace12f3fa21d))
 * Merge pull request #3158 from rabbitmq/mk-stricter-stop-start-assertions-in-quorum-queue-suite ([`aeadfc15d`](https://github.com/rabbitmq//commit/aeadfc15df757e3ca5c503eda8485912d9b4160e))
 * Manually backport #3137 ([`115136b5a`](https://github.com/rabbitmq//commit/115136b5ae60964516c7bbed96f721425b933735))
