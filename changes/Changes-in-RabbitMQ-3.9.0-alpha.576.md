@@ -4,6 +4,8 @@
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-common/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -19,6 +21,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-server/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-server/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-server/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -34,6 +38,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -49,6 +55,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -64,6 +72,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -79,6 +89,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -94,6 +106,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -109,6 +123,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -124,6 +140,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -139,6 +157,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -154,6 +174,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -169,6 +191,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -184,6 +208,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -199,6 +225,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -214,6 +242,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -229,6 +259,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -244,6 +276,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -259,6 +293,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -274,6 +310,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -289,6 +327,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -304,6 +344,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -319,6 +361,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -334,6 +378,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -349,6 +395,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -364,6 +412,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-sharding/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -379,6 +429,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -394,6 +446,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -409,6 +463,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -424,6 +480,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -439,6 +497,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -454,6 +514,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-top/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-top/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-top/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-top/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -469,6 +531,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-tracing/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -484,6 +548,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -499,6 +565,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -514,6 +582,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -529,6 +599,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -544,6 +616,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -559,6 +633,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -574,6 +650,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq//commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq//commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq//commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq//commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -591,6 +669,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-common/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -1409,6 +1489,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-server/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-server/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-server/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-server/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -2227,6 +2309,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -3045,6 +3129,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -3863,6 +3949,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -4681,6 +4769,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -5499,6 +5589,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -6317,6 +6409,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -7135,6 +7229,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -7953,6 +8049,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -8771,6 +8869,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -9589,6 +9689,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -10407,6 +10509,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -11225,6 +11329,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -12043,6 +12149,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -12861,6 +12969,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -13679,6 +13789,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -14497,6 +14609,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -15315,6 +15429,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -16133,6 +16249,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -16951,6 +17069,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -17769,6 +17889,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -18587,6 +18709,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -19405,6 +19529,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -20223,6 +20349,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-sharding/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -21041,6 +21169,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -21859,6 +21989,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -22677,6 +22809,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -23495,6 +23629,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -24313,6 +24449,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -25131,6 +25269,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-top/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-top/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-top/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-top/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-top/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -25949,6 +26089,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-tracing/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -26767,6 +26909,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -27585,6 +27729,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -28403,6 +28549,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -29221,6 +29369,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -30039,6 +30189,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -30857,6 +31009,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ac61c78554caeeb25226abeef94199288c25f16b))
@@ -31675,6 +31829,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq//commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
+* Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq//commit/771e9331240079f42ead025c15dc687271d3c35a))
 * Merge pull request #3166 from bogdando/fix_ocf_ra ([`91d7d3dd7`](https://github.com/rabbitmq//commit/91d7d3dd75edcaaaa9a82284fa5da70b43d18759))
 * Merge pull request #3157 from rabbitmq/stream-protocol-counters ([`5c4a4f2fc`](https://github.com/rabbitmq//commit/5c4a4f2fcfcba57c7ff59e1f81a75c0ceaea6d16))
 * Check publisher still exists on osiris_written event ([`ac61c7855`](https://github.com/rabbitmq//commit/ac61c78554caeeb25226abeef94199288c25f16b))
