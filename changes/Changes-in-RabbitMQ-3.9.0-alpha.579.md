@@ -4,6 +4,8 @@
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-common/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-common/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-common/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -22,6 +24,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-server/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-server/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-server/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-server/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-server/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -40,6 +44,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -58,6 +64,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -76,6 +84,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -94,6 +104,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -112,6 +124,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -130,6 +144,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -148,6 +164,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -166,6 +184,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -184,6 +204,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-federation/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-federation/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -202,6 +224,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -220,6 +244,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -238,6 +264,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -256,6 +284,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -274,6 +304,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -292,6 +324,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -310,6 +344,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -328,6 +364,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -346,6 +384,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -364,6 +404,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -382,6 +424,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -400,6 +444,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -418,6 +464,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -436,6 +484,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-sharding/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -454,6 +504,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -472,6 +524,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -490,6 +544,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -508,6 +564,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stream/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stream/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stream/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -526,6 +584,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -544,6 +604,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-top/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-top/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-top/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-top/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-top/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -562,6 +624,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-tracing/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -580,6 +644,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -598,6 +664,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -616,6 +684,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -634,6 +704,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -652,6 +724,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -670,6 +744,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -688,6 +764,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq//commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq//commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq//commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq//commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq//commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -708,6 +786,8 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-common/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-common/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-common/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -1529,6 +1609,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-server/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-server/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-server/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-server/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-server/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -2350,6 +2432,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -3171,6 +3255,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -3992,6 +4078,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -4813,6 +4901,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -5634,6 +5724,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -6455,6 +6547,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -7276,6 +7370,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -8097,6 +8193,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -8918,6 +9016,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-federation/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-federation/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -9739,6 +9839,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -10560,6 +10662,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -11381,6 +11485,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -12202,6 +12308,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -13023,6 +13131,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -13844,6 +13954,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -14665,6 +14777,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -15486,6 +15600,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -16307,6 +16423,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -17128,6 +17246,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -17949,6 +18069,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -18770,6 +18892,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -19591,6 +19715,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -20412,6 +20538,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-sharding/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -21233,6 +21361,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -22054,6 +22184,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -22875,6 +23007,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -23696,6 +23830,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stream/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stream/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stream/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -24517,6 +24653,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -25338,6 +25476,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-top/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-top/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-top/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-top/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-top/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -26159,6 +26299,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-tracing/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -26980,6 +27122,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -27801,6 +27945,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -28622,6 +28768,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -29443,6 +29591,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -30264,6 +30414,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -31085,6 +31237,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/771e9331240079f42ead025c15dc687271d3c35a))
@@ -31906,6 +32060,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Introduce a few new rabbit_policy listing functions ([`3218e2d54`](https://github.com/rabbitmq//commit/3218e2d54d4334af37045b71be61a8a877500118))
+* Mirrored supervisor: make it easier to keep track of group membership changes ([`ce4010823`](https://github.com/rabbitmq//commit/ce401082339df2b99401c2d02dd7e89f88d8cdd0))
 * Merge pull request #3172 from rabbitmq/update-contributing-guide ([`c02307bf6`](https://github.com/rabbitmq//commit/c02307bf647f1ff1f717a8bb7fee67a2402db534))
 * Drop a few exclusive terms still present in man pages ([`dd292acd7`](https://github.com/rabbitmq//commit/dd292acd7bb86f6c80347917c0872d3a9b63736b))
 * Merge pull request #3169 from rabbitmq/mk-more-idempotent-tracing-state-change ([`771e93312`](https://github.com/rabbitmq//commit/771e9331240079f42ead025c15dc687271d3c35a))
