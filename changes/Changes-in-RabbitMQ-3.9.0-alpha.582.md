@@ -4,6 +4,12 @@
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-common/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-common/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-common/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-common/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-common/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-common/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-common/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-common/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-common/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -29,6 +35,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-server/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-server/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-server/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-server/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-server/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-server/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-server/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-server/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-server/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -54,6 +66,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -79,6 +97,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -104,6 +128,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -129,6 +159,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -154,6 +190,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -179,6 +221,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -204,6 +252,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -229,6 +283,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -254,6 +314,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-federation/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-federation/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-federation/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-federation/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-federation/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-federation/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -279,6 +345,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -304,6 +376,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -329,6 +407,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -354,6 +438,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -379,6 +469,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -404,6 +500,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -429,6 +531,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -454,6 +562,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -479,6 +593,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -504,6 +624,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -529,6 +655,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -554,6 +686,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -579,6 +717,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -604,6 +748,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-sharding/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-sharding/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -629,6 +779,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-shovel/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-shovel/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -654,6 +810,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -679,6 +841,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stomp/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stomp/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -704,6 +872,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stream/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stream/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stream/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stream/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stream/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stream/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stream/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stream/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -729,6 +903,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -754,6 +934,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-top/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-top/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-top/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-top/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-top/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-top/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-top/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-top/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-top/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -779,6 +965,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-tracing/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-tracing/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -804,6 +996,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -829,6 +1027,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -854,6 +1058,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -879,6 +1089,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -904,6 +1120,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -929,6 +1151,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -954,6 +1182,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.9.0-beta.2`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq//commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq//commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq//commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq//commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq//commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq//commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq//commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq//commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq//commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -981,6 +1215,12 @@ Commits since `v3.9.0-beta.2`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-common/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-common/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-common/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-common/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-common/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-common/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-common/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-common/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-common/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -1809,6 +2049,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-server/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-server/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-server/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-server/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-server/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-server/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-server/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-server/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-server/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -2637,6 +2883,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -3465,6 +3717,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -4293,6 +4551,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -5121,6 +5385,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -5949,6 +6219,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -6777,6 +7053,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -7605,6 +7887,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -8433,6 +8721,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -9261,6 +9555,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-federation/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-federation/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-federation/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-federation/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-federation/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-federation/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -10089,6 +10389,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -10917,6 +11223,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -11745,6 +12057,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -12573,6 +12891,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -13401,6 +13725,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -14229,6 +14559,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -15057,6 +15393,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -15885,6 +16227,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -16713,6 +17061,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -17541,6 +17895,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -18369,6 +18729,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -19197,6 +19563,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -20025,6 +20397,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -20853,6 +21231,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-sharding/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-sharding/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -21681,6 +22065,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-shovel/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-shovel/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -22509,6 +22899,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -23337,6 +23733,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stomp/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stomp/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -24165,6 +24567,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stream/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stream/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stream/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stream/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stream/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stream/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stream/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stream/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -24993,6 +25401,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -25821,6 +26235,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-top/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-top/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-top/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-top/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-top/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-top/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-top/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-top/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-top/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -26649,6 +27069,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-tracing/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-tracing/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -27477,6 +27903,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -28305,6 +28737,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -29133,6 +29571,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -29961,6 +30405,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -30789,6 +31239,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -31617,6 +32073,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
@@ -32445,6 +32907,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add checksums for dependencies that have already been pinned ([`0d8c32cd0`](https://github.com/rabbitmq//commit/0d8c32cd0ca5984cf9dcfe59ebcf2e0f8bebb2ce))
+* Fetch prometheus from hex instead of github in bazel ([`2d3e4a509`](https://github.com/rabbitmq//commit/2d3e4a5091996e272b079fb2e2b801aa9459344f))
+* Pin prometheus.erl to v4.8.1 in worplace_helpers.bzl too ([`37b55d19c`](https://github.com/rabbitmq//commit/37b55d19c886151434d4cf86b5a6ea08ca71048c))
+* Pin prometheus.erl to hex 4.8.1 ([`37d837a9a`](https://github.com/rabbitmq//commit/37d837a9a2497a63a8ed814c7ebd21d38c0ba136))
+* Replace commit with store for offset persistence ([`20d6f19af`](https://github.com/rabbitmq//commit/20d6f19af123c4243aaabc4a55c9428daa96c775))
+* Use rabbitmq/osiris v1.0.0 ([`9e41a6f36`](https://github.com/rabbitmq//commit/9e41a6f365c45e048f93fbbfd583abf90222ac44))
 * Channel tracking: reduce log verbosity ([`621e0660f`](https://github.com/rabbitmq//commit/621e0660f63697c3fef2474ecd52bc67134dd42c))
 * Drop a couple of non-essential debug log messages ([`8daf0fd98`](https://github.com/rabbitmq//commit/8daf0fd98d89c09790d61339f153dd48ab17780a))
 * Merge pull request #3168 from rabbitmq/enable-all-plugins-in-dev-oci ([`834931469`](https://github.com/rabbitmq//commit/834931469ffb85150bbcadacd029cd5b3f1c8ff9))
