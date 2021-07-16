@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-common/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -28,6 +29,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-server/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-server/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-server/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-server/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -52,6 +54,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -76,6 +79,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -100,6 +104,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -124,6 +129,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -148,6 +154,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -172,6 +179,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -196,6 +204,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -220,6 +229,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -244,6 +254,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -268,6 +279,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -292,6 +304,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -316,6 +329,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -340,6 +354,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -364,6 +379,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -388,6 +404,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -412,6 +429,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -436,6 +454,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -460,6 +479,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -484,6 +504,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -508,6 +529,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -532,6 +554,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -556,6 +579,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -580,6 +604,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-sharding/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -604,6 +629,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -628,6 +654,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -652,6 +679,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -676,6 +704,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -700,6 +729,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -724,6 +754,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-top/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-top/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-top/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-top/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -748,6 +779,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-tracing/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -772,6 +804,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -796,6 +829,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -820,6 +854,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -844,6 +879,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -868,6 +904,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -892,6 +929,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -916,6 +954,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.9.0-rc.1`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq//commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq//commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq//commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq//commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -942,6 +981,7 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-common/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -1795,6 +1835,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-server/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-server/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-server/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-server/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -2648,6 +2689,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -3501,6 +3543,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -4354,6 +4397,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -5207,6 +5251,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -6060,6 +6105,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -6913,6 +6959,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -7766,6 +7813,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -8619,6 +8667,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -9472,6 +9521,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -10325,6 +10375,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -11178,6 +11229,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -12031,6 +12083,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -12884,6 +12937,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -13737,6 +13791,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -14590,6 +14645,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -15443,6 +15499,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -16296,6 +16353,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -17149,6 +17207,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -18002,6 +18061,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -18855,6 +18915,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -19708,6 +19769,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -20561,6 +20623,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -21414,6 +21477,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-sharding/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -22267,6 +22331,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -23120,6 +23185,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -23973,6 +24039,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -24826,6 +24893,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -25679,6 +25747,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -26532,6 +26601,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-top/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-top/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-top/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-top/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -27385,6 +27455,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-tracing/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -28238,6 +28309,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -29091,6 +29163,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -29944,6 +30017,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -30797,6 +30871,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -31650,6 +31725,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -32503,6 +32579,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
@@ -33356,6 +33433,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq//commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq//commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq//commit/568151062de88069cac275d5145b2d448c3827d5))
 * Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq//commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
