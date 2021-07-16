@@ -1,979 +1,394 @@
-# Changes since RabbitMQ 3.9.0-rc.1
+# Changes since RabbitMQ 3.9.0-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-common/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-common/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-common/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-common/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-common/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-common/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-common/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-common/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-common/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-common/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-common/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-common/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-common/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-common/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-common/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-common/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-common/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-common/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-common/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-server/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-server/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-server/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-server/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-server/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-server/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-server/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-server/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-server/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-server/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-server/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-server/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-server/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-server/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-server/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-server/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-server/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-server/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-server/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-server/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-server/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-server/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-server/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-federation/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-federation/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-federation/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-federation/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-federation/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-federation/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-federation/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-federation/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-federation/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-federation/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-management/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-management/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-management/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-management/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-management/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-management/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-management/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-management/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-management/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-management/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-management/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-management/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-management/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-management/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-management/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-management/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-sharding/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-sharding/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-sharding/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-shovel/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-shovel/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-stomp/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stomp/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-stream`](https://github.com/rabbitmq/rabbitmq-stream)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-stream/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-stream/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-stream/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-stream/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-stream/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-stream/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-stream/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-stream/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-stream/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-stream/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-stream/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-stream/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-stream/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-stream/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-stream/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stream/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stream/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-stream-management`](https://github.com/rabbitmq/rabbitmq-stream-management)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-top/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-top/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-top/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-top/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-top/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-top/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-top/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-top/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-top/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-top/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-top/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-top/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-top/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-top/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-top/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-top/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-top/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-top/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-top/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-top/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-top/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-top/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-top/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-top/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-top/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-tracing/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-tracing/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-tracing/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 ## [``](https://github.com/rabbitmq/)
 
-Commits since `v3.9.0-rc.1`:
+Commits since `v3.9.0-rc.2`:
 
-* Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq//commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
-* Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq//commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
-* Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq//commit/568151062de88069cac275d5145b2d448c3827d5))
-* Fixup previous commit ([`5f198314c`](https://github.com/rabbitmq//commit/5f198314cf9fa83c15a397fc95e0637c53a63c63))
-* Add REPO_URL to the buildbuddy build metadata ([`5a708a808`](https://github.com/rabbitmq//commit/5a708a8086c3542ff9929393468539d7db8dbcfd))
-* Mark per_vhost_connection_limit_SUITE as flaky ([`bb5029284`](https://github.com/rabbitmq//commit/bb5029284c86e7b94c018ae537297d5a9e95c941))
-* Further refinements to .bazelrc ([`8d3961f5e`](https://github.com/rabbitmq//commit/8d3961f5e0f0a8e13f080612ddfe957339e76d31))
-* Use a split .bazelrc so we can check most of the file into the repo ([`3f00d1824`](https://github.com/rabbitmq//commit/3f00d1824c240e69c79ec0dfaa4c528d1f3a53c2))
-* Update cross-workflow reference in actions ([`f7e461435`](https://github.com/rabbitmq//commit/f7e461435697ae8cc325f8dcbc7a5aa758469d8b))
-* Also assert no missing suites for all other deps ([`ccf0c8cc3`](https://github.com/rabbitmq//commit/ccf0c8cc3b786dfb49ba7c8cb1aa0db8144a434f))
-* Add an assertion that no deps/rabbit common test suites are missing ([`2a72c90e9`](https://github.com/rabbitmq//commit/2a72c90e99c313867f5fc2b75bda2753718efe23))
-* Use bazel-erlang 1.1.0 ([`dc1b1d296`](https://github.com/rabbitmq//commit/dc1b1d296ceda88ed4ea633e81f67714fe835fe9))
-* Avoid using a duplicate group name in rabbitm_stream_queue_SUITE ([`0855fa78a`](https://github.com/rabbitmq//commit/0855fa78a520b4d793353b3c306e21202ba3d146))
-* Use bazel-erlang semi-automatic suite sharding ([`dc35c67c3`](https://github.com/rabbitmq//commit/dc35c67c32edbe4bf64a211734ac4878bcd63108))
-* Remove unused load statements from bazel files ([`92b6a5936`](https://github.com/rabbitmq//commit/92b6a593673e9db971173f812cc469e5dbe12ef4))
-* Pick up more recent rabbitmq-server-buildenv ([`e2e35afb8`](https://github.com/rabbitmq//commit/e2e35afb8caed5e46aff2bef79b89db2f1f0ee20))
-* Separate BuildBuddy caches by Erlang version ([`4078c8c76`](https://github.com/rabbitmq//commit/4078c8c76bae44fc27021cd5936e7d434e7fdec6))
-* Merge pull request #3187 from rabbitmq/less-chatty-mqtt ([`d234e88ba`](https://github.com/rabbitmq//commit/d234e88bad53cae2d1ef473cb92aace8467aa5f9))
-* Merge pull request #3180 from tomyouyou/start_ssl_listener_wrong_para_order ([`9029cdeb3`](https://github.com/rabbitmq//commit/9029cdeb3579659de2c308e21d12815aed8335b4))
-* Build otp-min & otp-max dev container images (OCIs) ([`bcfd4c5de`](https://github.com/rabbitmq//commit/bcfd4c5de26fdb8671f00614a3de74aba750d831))
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq//commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq//commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq//commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq//commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq//commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 
 # Changes since RabbitMQ 3.8.10
 
@@ -981,6 +396,11 @@ Commits since `v3.9.0-rc.1`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-common/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-common/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-common/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -1835,6 +1255,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-server/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-server/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-server/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-server/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-server/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-server/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-server/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-server/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -2689,6 +2114,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -3543,6 +2973,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -4397,6 +3832,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -5251,6 +4691,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -6105,6 +5550,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -6959,6 +6409,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -7813,6 +7268,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -8667,6 +8127,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -9521,6 +8986,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-federation/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-federation/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -10375,6 +9845,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -11229,6 +10704,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -12083,6 +11563,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -12937,6 +12422,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -13791,6 +13281,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -14645,6 +14140,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -15499,6 +14999,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -16353,6 +15858,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -17207,6 +16717,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -18061,6 +17576,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -18915,6 +18435,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -19769,6 +19294,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -20623,6 +20153,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -21477,6 +21012,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-sharding/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-sharding/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -22331,6 +21871,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-shovel/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -23185,6 +22730,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -24039,6 +23589,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stomp/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -24893,6 +24448,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stream/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stream/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -25747,6 +25307,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -26601,6 +26166,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-top/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-top/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-top/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-top/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-top/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-top/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-top/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-top/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -27455,6 +27025,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-tracing/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-tracing/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -28309,6 +27884,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -29163,6 +28743,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -30017,6 +29602,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -30871,6 +30461,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -31725,6 +31320,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -32579,6 +32179,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/568151062de88069cac275d5145b2d448c3827d5))
@@ -33433,6 +33038,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq//commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
+* Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq//commit/b789674965bcce71c16ea68eb48acb7a59bae866))
+* Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq//commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
+* Replace some static sleeps in tests with dynamic waits ([`953489161`](https://github.com/rabbitmq//commit/953489161be0d6334bea7ed8d7a0451022691e41))
+* Fixup rabbitmq_federation:queue_SUITE for mixed version testing ([`86c33840c`](https://github.com/rabbitmq//commit/86c33840c0a48f00dc9e8547b489252e2d7e7009))
 * Event exchange: explicitly translate two more known event types ([`938d8fe33`](https://github.com/rabbitmq//commit/938d8fe334618ab989761cd59ad14f05c981a3d7))
 * Merge pull request #3188 from rabbitmq/list-stream-connections-timeout ([`56fb97de4`](https://github.com/rabbitmq//commit/56fb97de4bf1b11726c54984582857b0f6b3fb62))
 * Merge pull request #3177 from rabbitmq/stream-commit-offset-becomes-store-offset ([`568151062`](https://github.com/rabbitmq//commit/568151062de88069cac275d5145b2d448c3827d5))
