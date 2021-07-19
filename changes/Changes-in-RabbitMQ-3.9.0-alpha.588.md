@@ -4,6 +4,11 @@
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-common/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-common/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -14,6 +19,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-server/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-server/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-server/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-server/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-server/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-server/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-server/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-server/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -24,6 +34,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -34,6 +49,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -44,6 +64,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -54,6 +79,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -64,6 +94,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -74,6 +109,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -84,6 +124,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -94,6 +139,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -104,6 +154,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-federation/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -114,6 +169,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -124,6 +184,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -134,6 +199,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -144,6 +214,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -154,6 +229,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -164,6 +244,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -174,6 +259,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -184,6 +274,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -194,6 +289,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -204,6 +304,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -214,6 +319,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -224,6 +334,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -234,6 +349,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -244,6 +364,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -254,6 +379,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -264,6 +394,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -274,6 +409,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -284,6 +424,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stream/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -294,6 +439,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -304,6 +454,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-top/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-top/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-top/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-top/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-top/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-top/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-top/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-top/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -314,6 +469,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -324,6 +484,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -334,6 +499,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -344,6 +514,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -354,6 +529,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -364,6 +544,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -374,6 +559,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -384,6 +574,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq//commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq//commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq//commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq//commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq//commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq//commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq//commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq//commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -396,6 +591,11 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-common/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-common/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -1255,6 +1455,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-server/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-server/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-server/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-server/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-server/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-server/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-server/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-server/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -2114,6 +2319,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -2973,6 +3183,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -3832,6 +4047,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -4691,6 +4911,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -5550,6 +5775,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -6409,6 +6639,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -7268,6 +7503,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -8127,6 +8367,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -8986,6 +9231,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-federation/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -9845,6 +10095,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -10704,6 +10959,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -11563,6 +11823,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -12422,6 +12687,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -13281,6 +13551,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -14140,6 +14415,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -14999,6 +15279,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -15858,6 +16143,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -16717,6 +17007,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -17576,6 +17871,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -18435,6 +18735,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -19294,6 +19599,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -20153,6 +20463,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -21012,6 +21327,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -21871,6 +22191,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -22730,6 +23055,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -23589,6 +23919,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -24448,6 +24783,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stream/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -25307,6 +25647,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -26166,6 +26511,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-top/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-top/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-top/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-top/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-top/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-top/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-top/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-top/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -27025,6 +27375,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -27884,6 +28239,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -28743,6 +29103,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -29602,6 +29967,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -30461,6 +30831,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -31320,6 +31695,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -32179,6 +32559,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
@@ -33038,6 +33423,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq//commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
+* Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq//commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
+* Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq//commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
+* rabbit_vhost: introduce all_tagged_with/1 ([`0ff7158e1`](https://github.com/rabbitmq//commit/0ff7158e11da4dcb6f7f8727ea4b7958a5fcdf6c))
+* ctl add_vhost: propagate tags if no description is given ([`c030ec11b`](https://github.com/rabbitmq//commit/c030ec11b7bf59307b27217396df24742e7e52b3))
 * Add some shas for pinned deps ([`f82bc31cf`](https://github.com/rabbitmq//commit/f82bc31cf35d40eb9ff71101601a48c0014012ff))
 * Make things a little more consistent between per_*_limit suites ([`b78967496`](https://github.com/rabbitmq//commit/b789674965bcce71c16ea68eb48acb7a59bae866))
 * Try to reduce flakes in per_user_connection_channel_limit_partitions_SUITE ([`3a014d411`](https://github.com/rabbitmq//commit/3a014d41156e29c13a0659ef73b6d4d937cdb208))
