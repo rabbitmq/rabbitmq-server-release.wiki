@@ -4,6 +4,10 @@
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-common/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -19,6 +23,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-server/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-server/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-server/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-server/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-server/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-server/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -34,6 +42,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -49,6 +61,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -64,6 +80,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -79,6 +99,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -94,6 +118,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -109,6 +137,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -124,6 +156,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -139,6 +175,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -154,6 +194,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -169,6 +213,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -184,6 +232,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -199,6 +251,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -214,6 +270,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -229,6 +289,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -244,6 +308,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -259,6 +327,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -274,6 +346,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -289,6 +365,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -304,6 +384,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -319,6 +403,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -334,6 +422,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -349,6 +441,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -364,6 +460,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -379,6 +479,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -394,6 +498,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -409,6 +517,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -424,6 +536,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stream/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -439,6 +555,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -454,6 +574,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-top/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-top/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-top/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-top/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-top/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-top/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -469,6 +593,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -484,6 +612,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -499,6 +631,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -514,6 +650,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -529,6 +669,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -544,6 +688,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -559,6 +707,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -574,6 +726,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq//commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq//commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq//commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq//commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq//commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq//commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq//commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -591,6 +747,10 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-common/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -1455,6 +1615,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-server/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-server/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-server/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-server/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-server/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-server/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -2319,6 +2483,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -3183,6 +3351,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -4047,6 +4219,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -4911,6 +5087,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -5775,6 +5955,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -6639,6 +6823,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -7503,6 +7691,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -8367,6 +8559,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -9231,6 +9427,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -10095,6 +10295,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -10959,6 +11163,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -11823,6 +12031,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -12687,6 +12899,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -13551,6 +13767,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -14415,6 +14635,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -15279,6 +15503,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -16143,6 +16371,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -17007,6 +17239,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -17871,6 +18107,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -18735,6 +18975,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -19599,6 +19843,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -20463,6 +20711,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -21327,6 +21579,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -22191,6 +22447,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -23055,6 +23315,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -23919,6 +24183,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -24783,6 +25051,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stream/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -25647,6 +25919,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -26511,6 +26787,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-top/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-top/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-top/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-top/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-top/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-top/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -27375,6 +27655,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -28239,6 +28523,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -29103,6 +29391,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -29967,6 +30259,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -30831,6 +31127,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -31695,6 +31995,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -32559,6 +32863,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
@@ -33423,6 +33731,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq//commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
+* rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq//commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
+* Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq//commit/be99290da165e4830f1cc313574de7d5a7026727))
+* Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`e8b794f5d`](https://github.com/rabbitmq//commit/e8b794f5d54054fec0419cbb30ea79d882e861df))
 * Merge pull request #3194 from rabbitmq/stream-reader-state-timeouts ([`f3c03f6da`](https://github.com/rabbitmq//commit/f3c03f6dafa9ae00692cc354900e136c24855a28))
 * Mixed version testing in bazel (#3200) ([`6f24943f0`](https://github.com/rabbitmq//commit/6f24943f038b40a0bc368c344cc0b1dd8f4b9f93))
 * Increase a timeout for flakiness sake ([`a6ff7294c`](https://github.com/rabbitmq//commit/a6ff7294ce5d55606a5a74631d4b2745e48edfba))
