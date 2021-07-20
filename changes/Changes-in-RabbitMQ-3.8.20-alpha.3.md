@@ -4,6 +4,10 @@
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-common/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-common/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-common/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-common/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-common/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-common/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-common/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -31,6 +35,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-server/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-server/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-server/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-server/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-server/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-server/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -58,6 +66,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -85,6 +97,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -112,6 +128,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -139,6 +159,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -166,6 +190,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -193,6 +221,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -220,6 +252,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -247,6 +283,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -274,6 +314,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-federation/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-federation/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-federation/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-federation/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-federation/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-federation/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -301,6 +345,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -328,6 +376,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -355,6 +407,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -382,6 +438,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -409,6 +469,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -436,6 +500,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -463,6 +531,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -490,6 +562,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -517,6 +593,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -544,6 +624,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -571,6 +655,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -598,6 +686,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -625,6 +717,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -652,6 +748,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-sharding/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -679,6 +779,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-shovel/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -706,6 +810,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -733,6 +841,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-stomp/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -760,6 +872,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-top/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-top/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-top/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-top/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-top/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-top/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-top/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -787,6 +903,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-tracing/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -814,6 +934,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -841,6 +965,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -868,6 +996,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -895,6 +1027,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -922,6 +1058,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -949,6 +1089,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -976,6 +1120,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq//commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq//commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq//commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq//commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq//commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq//commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq//commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1005,6 +1153,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-common/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-common/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-common/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-common/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-common/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-common/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-common/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1032,6 +1184,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-server/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-server/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-server/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-server/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-server/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-server/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1059,6 +1215,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1086,6 +1246,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1113,6 +1277,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1140,6 +1308,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1167,6 +1339,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1194,6 +1370,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1221,6 +1401,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1248,6 +1432,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1275,6 +1463,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-federation/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-federation/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-federation/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-federation/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-federation/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-federation/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1302,6 +1494,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1329,6 +1525,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1356,6 +1556,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1383,6 +1587,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1410,6 +1618,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1437,6 +1649,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1464,6 +1680,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1491,6 +1711,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1518,6 +1742,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1545,6 +1773,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1572,6 +1804,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1599,6 +1835,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1626,6 +1866,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1653,6 +1897,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-sharding/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1680,6 +1928,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-shovel/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1707,6 +1959,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1734,6 +1990,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-stomp/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1761,6 +2021,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-top/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-top/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-top/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-top/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-top/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-top/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-top/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1788,6 +2052,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-tracing/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1815,6 +2083,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1842,6 +2114,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1869,6 +2145,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1896,6 +2176,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1923,6 +2207,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1950,6 +2238,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
@@ -1977,6 +2269,10 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`27448c258`](https://github.com/rabbitmq//commit/27448c2581c5c871ef971dd653589125a090c775))
+* Increase timeouts in aws peer discovery integration suite ([`58d1f478d`](https://github.com/rabbitmq//commit/58d1f478d9a29002dc9d6c951531a97a43ce57e1))
+* Mixed version testing in bazel (#3200) ([`6864d9603`](https://github.com/rabbitmq//commit/6864d9603839db923d58caa5432ba8154fc23efa))
+* Increase a timeout for flakiness sake ([`e3b856c6b`](https://github.com/rabbitmq//commit/e3b856c6b3239d31c6dc965a9ab0259db12b50fb))
 * Merge pull request #3202 from rabbitmq/validate-amqp0-9-1-queue-name-length-in-management-ui ([`72c0de393`](https://github.com/rabbitmq//commit/72c0de39369c40b9722967fc6038a0e54d8fb0aa))
 * ctl add_vhost: propagate tags if no description is given ([`1767d2116`](https://github.com/rabbitmq//commit/1767d21163c9f974e8eb44edcf798875d1d6ad56))
 * Further fixes for backported build related commits ([`362f1a564`](https://github.com/rabbitmq//commit/362f1a564ed53ba8a63d559027df41ebc1be8b19))
