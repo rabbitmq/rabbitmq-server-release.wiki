@@ -4,6 +4,14 @@
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-common/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-common/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-common/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-common/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-common/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -26,6 +34,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-server/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-server/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-server/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-server/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-server/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-server/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-server/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-server/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -48,6 +64,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -70,6 +94,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -92,6 +124,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -114,6 +154,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -136,6 +184,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -158,6 +214,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -180,6 +244,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -202,6 +274,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -224,6 +304,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-federation/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-federation/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-federation/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-federation/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -246,6 +334,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -268,6 +364,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -290,6 +394,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -312,6 +424,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -334,6 +454,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -356,6 +484,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -378,6 +514,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -400,6 +544,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -422,6 +574,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -444,6 +604,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -466,6 +634,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -488,6 +664,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -510,6 +694,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -532,6 +724,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-sharding/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -554,6 +754,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -576,6 +784,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -598,6 +814,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -620,6 +844,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stream/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stream/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stream/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stream/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -642,6 +874,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -664,6 +904,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-top/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-top/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-top/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-top/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-top/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-top/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-top/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-top/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-top/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-top/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -686,6 +934,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-tracing/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -708,6 +964,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -730,6 +994,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -752,6 +1024,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -774,6 +1054,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -796,6 +1084,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -818,6 +1114,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -840,6 +1144,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq//commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq//commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq//commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq//commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq//commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq//commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq//commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq//commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq//commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq//commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq//commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -864,6 +1176,14 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-common/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-common/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-common/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-common/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-common/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -1735,6 +2055,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-server/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-server/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-server/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-server/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-server/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-server/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-server/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-server/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -2606,6 +2934,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -3477,6 +3813,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -4348,6 +4692,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -5219,6 +5571,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -6090,6 +6450,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -6961,6 +7329,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -7832,6 +8208,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -8703,6 +9087,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -9574,6 +9966,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-federation/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-federation/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-federation/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-federation/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -10445,6 +10845,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -11316,6 +11724,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -12187,6 +12603,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -13058,6 +13482,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -13929,6 +14361,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -14800,6 +15240,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -15671,6 +16119,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -16542,6 +16998,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -17413,6 +17877,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -18284,6 +18756,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -19155,6 +19635,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -20026,6 +20514,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -20897,6 +21393,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -21768,6 +22272,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-sharding/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -22639,6 +23151,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -23510,6 +24030,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -24381,6 +24909,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -25252,6 +25788,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stream/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stream/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stream/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stream/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -26123,6 +26667,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -26994,6 +27546,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-top/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-top/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-top/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-top/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-top/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-top/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-top/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-top/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-top/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-top/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -27865,6 +28425,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-tracing/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -28736,6 +29304,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -29607,6 +30183,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -30478,6 +31062,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -31349,6 +31941,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -32220,6 +32820,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -33091,6 +33699,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
@@ -33962,6 +34578,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq//commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
+* Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq//commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
+* Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq//commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
+* Fix accidental test case skip when not using mixed versions ([`b1e4af41a`](https://github.com/rabbitmq//commit/b1e4af41abca7f6d8729146b107f50e3d3480989))
+* Add bazel-test make target so that we can run tests in bazel quickly (#3138) ([`e333645ed`](https://github.com/rabbitmq//commit/e333645ede46a19cff7f453e54525e938c427de8))
+* Merge pull request #3213 from rabbitmq/fix-rabbitmq-prometheus-runtime-dep ([`311f804f1`](https://github.com/rabbitmq//commit/311f804f17d42fe2c13db2fcd68f23e6772c8946))
+* Merge pull request #3205 from rabbitmq/send-www-authenticate-when-basic-auth-present ([`70e07982e`](https://github.com/rabbitmq//commit/70e07982e434929ece7b5f095165c5ccd8de78d9))
+* Correct Publish frame docs ([`edf0520d4`](https://github.com/rabbitmq//commit/edf0520d4a19b124615daec0b79ea5cbe75fedea))
 * rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq//commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
 * Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq//commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
 * Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq//commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
