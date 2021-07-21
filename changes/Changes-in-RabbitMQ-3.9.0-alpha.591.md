@@ -4,6 +4,9 @@
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -23,6 +26,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-server/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-server/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-server/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-server/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -42,6 +48,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -61,6 +70,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -80,6 +92,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -99,6 +114,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -118,6 +136,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -137,6 +158,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -156,6 +180,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -175,6 +202,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -194,6 +224,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -213,6 +246,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -232,6 +268,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -251,6 +290,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -270,6 +312,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -289,6 +334,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -308,6 +356,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -327,6 +378,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -346,6 +400,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -365,6 +422,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -384,6 +444,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -403,6 +466,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -422,6 +488,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -441,6 +510,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -460,6 +532,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -479,6 +554,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -498,6 +576,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -517,6 +598,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -536,6 +620,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -555,6 +642,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -574,6 +664,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-top/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-top/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-top/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-top/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-top/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -593,6 +686,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -612,6 +708,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -631,6 +730,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -650,6 +752,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -669,6 +774,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -688,6 +796,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -707,6 +818,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -726,6 +840,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq//commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq//commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq//commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq//commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq//commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq//commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -747,6 +864,9 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -1615,6 +1735,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-server/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-server/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-server/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-server/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -2483,6 +2606,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -3351,6 +3477,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -4219,6 +4348,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -5087,6 +5219,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -5955,6 +6090,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -6823,6 +6961,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -7691,6 +7832,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -8559,6 +8703,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -9427,6 +9574,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -10295,6 +10445,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -11163,6 +11316,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -12031,6 +12187,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -12899,6 +13058,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -13767,6 +13929,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -14635,6 +14800,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -15503,6 +15671,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -16371,6 +16542,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -17239,6 +17413,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -18107,6 +18284,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -18975,6 +19155,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -19843,6 +20026,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -20711,6 +20897,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -21579,6 +21768,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -22447,6 +22639,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -23315,6 +23510,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -24183,6 +24381,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -25051,6 +25252,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -25919,6 +26123,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -26787,6 +26994,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-top/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-top/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-top/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-top/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-top/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -27655,6 +27865,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -28523,6 +28736,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -29391,6 +29607,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -30259,6 +30478,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -31127,6 +31349,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -31995,6 +32220,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -32863,6 +33091,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/be99290da165e4830f1cc313574de7d5a7026727))
@@ -33731,6 +33962,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* rabbit_stream_reader: convert most log messages to debug ones ([`b1c1a59e1`](https://github.com/rabbitmq//commit/b1c1a59e1f87c641205b42c0098d00bccf227da5))
+* Merge pull request #3206 from johanrhodin/patch-2 ([`bb35b985e`](https://github.com/rabbitmq//commit/bb35b985ed33a68f2e5e4da2fef2e7a71cac56a4))
+* Peer discovery aws integration tests run when their workflow changes ([`0584bc564`](https://github.com/rabbitmq//commit/0584bc5641006f811c2276254c3b3faf8b3207e7))
 * Increase timeouts in aws peer discovery integration suite ([`fe7da34ce`](https://github.com/rabbitmq//commit/fe7da34ce32754288e722d5ffabbf255cb1f8472))
 * rabbit_stream_reader: these should not be logged at info level ([`656253aee`](https://github.com/rabbitmq//commit/656253aeed994141f1a6491b258d7d7aeb3524ca))
 * Squash a compiler warning ([`be99290da`](https://github.com/rabbitmq//commit/be99290da165e4830f1cc313574de7d5a7026727))
