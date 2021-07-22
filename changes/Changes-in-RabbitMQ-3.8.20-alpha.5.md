@@ -4,6 +4,7 @@
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-common/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-common/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -40,6 +41,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-server/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-server/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-server/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -76,6 +78,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -112,6 +115,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -148,6 +152,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -184,6 +189,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -220,6 +226,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -256,6 +263,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -292,6 +300,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -328,6 +337,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -364,6 +374,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -400,6 +411,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -436,6 +448,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -472,6 +485,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -508,6 +522,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -544,6 +559,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -580,6 +596,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -616,6 +633,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -652,6 +670,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -688,6 +707,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -724,6 +744,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -760,6 +781,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -796,6 +818,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -832,6 +855,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -868,6 +892,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-sharding/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -904,6 +929,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -940,6 +966,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -976,6 +1003,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1012,6 +1040,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-top/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-top/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-top/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1048,6 +1077,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-tracing/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1084,6 +1114,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1120,6 +1151,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1156,6 +1188,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1192,6 +1225,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1228,6 +1262,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1264,6 +1299,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1300,6 +1336,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq//commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq//commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq//commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq//commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1338,6 +1375,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-common/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-common/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1374,6 +1412,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-server/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-server/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-server/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1410,6 +1449,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1446,6 +1486,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1482,6 +1523,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1518,6 +1560,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1554,6 +1597,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1590,6 +1634,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1626,6 +1671,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1662,6 +1708,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1698,6 +1745,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1734,6 +1782,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1770,6 +1819,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1806,6 +1856,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1842,6 +1893,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1878,6 +1930,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1914,6 +1967,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1950,6 +2004,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -1986,6 +2041,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2022,6 +2078,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2058,6 +2115,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2094,6 +2152,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2130,6 +2189,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2166,6 +2226,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2202,6 +2263,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-sharding/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2238,6 +2300,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2274,6 +2337,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2310,6 +2374,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2346,6 +2411,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-top/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-top/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-top/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2382,6 +2448,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-tracing/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2418,6 +2485,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2454,6 +2522,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2490,6 +2559,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2526,6 +2596,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2562,6 +2633,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2598,6 +2670,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
@@ -2634,6 +2707,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq//commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq//commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq//commit/831863f3930a155be49504c788da9089dd466dce))
 * Fix accidental test case skip when not using mixed versions ([`eec379c2c`](https://github.com/rabbitmq//commit/eec379c2c42c5a7ed66f58bf0685352fa51e012d))
