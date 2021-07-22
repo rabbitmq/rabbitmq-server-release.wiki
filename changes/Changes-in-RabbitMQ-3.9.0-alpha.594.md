@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-common/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -34,6 +35,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-server/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-server/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-server/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -64,6 +66,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -94,6 +97,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -124,6 +128,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -154,6 +159,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -184,6 +190,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -214,6 +221,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -244,6 +252,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -274,6 +283,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -304,6 +314,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-federation/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -334,6 +345,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -364,6 +376,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -394,6 +407,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -424,6 +438,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -454,6 +469,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -484,6 +500,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -514,6 +531,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -544,6 +562,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -574,6 +593,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -604,6 +624,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -634,6 +655,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -664,6 +686,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -694,6 +717,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -724,6 +748,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-sharding/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -754,6 +779,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -784,6 +810,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -814,6 +841,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -844,6 +872,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stream/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -874,6 +903,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -904,6 +934,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-top/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-top/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-top/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -934,6 +965,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-tracing/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -964,6 +996,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -994,6 +1027,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1024,6 +1058,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1054,6 +1089,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1084,6 +1120,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1114,6 +1151,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1144,6 +1182,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.9.0-rc.2`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq//commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq//commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq//commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq//commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -1176,6 +1215,7 @@ Commits since `v3.9.0-rc.2`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-common/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -2055,6 +2095,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-server/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-server/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-server/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -2934,6 +2975,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -3813,6 +3855,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -4692,6 +4735,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -5571,6 +5615,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -6450,6 +6495,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -7329,6 +7375,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -8208,6 +8255,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -9087,6 +9135,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -9966,6 +10015,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-federation/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -10845,6 +10895,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -11724,6 +11775,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -12603,6 +12655,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -13482,6 +13535,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -14361,6 +14415,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -15240,6 +15295,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -16119,6 +16175,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -16998,6 +17055,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -17877,6 +17935,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -18756,6 +18815,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -19635,6 +19695,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -20514,6 +20575,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -21393,6 +21455,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -22272,6 +22335,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-sharding/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -23151,6 +23215,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -24030,6 +24095,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -24909,6 +24975,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -25788,6 +25855,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stream/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -26667,6 +26735,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -27546,6 +27615,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-top/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-top/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-top/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -28425,6 +28495,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-tracing/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -29304,6 +29375,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -30183,6 +30255,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -31062,6 +31135,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -31941,6 +32015,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -32820,6 +32895,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -33699,6 +33775,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
@@ -34578,6 +34655,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Let's just test rabbitmq master against dev versions of erlang ([`71a6956eb`](https://github.com/rabbitmq//commit/71a6956ebb9c0cce67e4298c06030151535294d7))
 * Don't run Test Erlang Git Master workflow on every push ([`948f5ecd5`](https://github.com/rabbitmq//commit/948f5ecd5832908077e2033fdc053be4fc8df4b4))
 * Merge pull request #3216 from rabbitmq/mk-quorum-queue-oldest-known-message-command ([`923432150`](https://github.com/rabbitmq//commit/923432150ce00eefd4b756cf121eab3ae0265fdf))
 * Test nightly with Erlang built from otp/master (#3215) ([`5c1d853d2`](https://github.com/rabbitmq//commit/5c1d853d282a0279cfcb9de099b7ddf699e7b887))
