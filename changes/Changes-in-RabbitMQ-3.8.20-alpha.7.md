@@ -4,6 +4,14 @@
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-common/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-common/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-common/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-common/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-common/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -41,6 +49,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-server/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-server/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-server/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-server/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-server/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-server/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-server/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-server/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -78,6 +94,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -115,6 +139,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -152,6 +184,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -189,6 +229,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -226,6 +274,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -263,6 +319,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -300,6 +364,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -337,6 +409,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -374,6 +454,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-federation/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -411,6 +499,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -448,6 +544,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -485,6 +589,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -522,6 +634,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -559,6 +679,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -596,6 +724,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -633,6 +769,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -670,6 +814,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -707,6 +859,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -744,6 +904,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -781,6 +949,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -818,6 +994,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -855,6 +1039,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -892,6 +1084,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-sharding/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -929,6 +1129,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -966,6 +1174,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1003,6 +1219,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1040,6 +1264,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-top/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-top/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-top/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-top/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-top/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-top/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-top/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-top/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1077,6 +1309,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-tracing/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1114,6 +1354,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1151,6 +1399,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1188,6 +1444,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1225,6 +1489,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1262,6 +1534,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1299,6 +1579,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1336,6 +1624,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq//commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq//commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq//commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq//commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq//commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq//commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq//commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq//commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq//commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq//commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq//commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1375,6 +1671,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-common/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-common/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-common/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-common/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-common/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1412,6 +1716,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-server/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-server/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-server/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-server/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-server/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-server/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-server/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-server/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1449,6 +1761,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1486,6 +1806,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1523,6 +1851,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1560,6 +1896,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1597,6 +1941,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1634,6 +1986,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1671,6 +2031,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1708,6 +2076,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1745,6 +2121,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-federation/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1782,6 +2166,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1819,6 +2211,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1856,6 +2256,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1893,6 +2301,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1930,6 +2346,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -1967,6 +2391,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2004,6 +2436,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2041,6 +2481,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2078,6 +2526,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2115,6 +2571,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2152,6 +2616,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2189,6 +2661,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2226,6 +2706,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2263,6 +2751,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-sharding/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2300,6 +2796,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2337,6 +2841,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2374,6 +2886,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2411,6 +2931,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-top/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-top/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-top/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-top/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-top/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-top/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-top/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-top/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2448,6 +2976,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-tracing/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2485,6 +3021,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2522,6 +3066,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2559,6 +3111,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2596,6 +3156,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2633,6 +3201,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2670,6 +3246,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/831863f3930a155be49504c788da9089dd466dce))
@@ -2707,6 +3291,14 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq//commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
+* Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq//commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
+* Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq//commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
+* Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`5c1fe02a8`](https://github.com/rabbitmq//commit/5c1fe02a8e9158b45bd65ffbb8e6bcfe242767b7))
+* bazel timeouts ([`123ca1f42`](https://github.com/rabbitmq//commit/123ca1f4284769c168a33934360ea99f919d5692))
+* bump test timeouts ([`9b9556d33`](https://github.com/rabbitmq//commit/9b9556d333216d15f616b0293220a35b7a656249))
+* Merge pull request #3233 from britto/fix-ensure-safe-call-timeout-clause ([`9100df8bc`](https://github.com/rabbitmq//commit/9100df8bc5cff9934329408c996f2a83b6f44200))
+* Merge pull request #3232 from britto/adjust-initial-gen-server-call-timeout ([`9a9a280e8`](https://github.com/rabbitmq//commit/9a9a280e8df2c8a91b6551c2b65a39dcaa6c5a31))
 * Let's just test rabbitmq master against dev versions of erlang ([`b154d2a89`](https://github.com/rabbitmq//commit/b154d2a8975715a6b9cb869f9a13d8d62602eb01))
 * Don't run Test Erlang Git Master workflow on every push ([`d7f2cf55c`](https://github.com/rabbitmq//commit/d7f2cf55c90fa6b0c1d1e25dcf9a80734460dfff))
 * Test nightly with Erlang built from otp/master (#3215) ([`831863f39`](https://github.com/rabbitmq//commit/831863f3930a155be49504c788da9089dd466dce))
