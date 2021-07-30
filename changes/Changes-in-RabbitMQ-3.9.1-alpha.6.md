@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-common/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-common/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-common/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-common/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -32,6 +33,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-server/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-server/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-server/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-server/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -60,6 +62,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -88,6 +91,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -116,6 +120,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -144,6 +149,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -172,6 +178,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -200,6 +207,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -228,6 +236,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -256,6 +265,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -284,6 +294,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-federation/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-federation/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -312,6 +323,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -340,6 +352,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -368,6 +381,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -396,6 +410,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -424,6 +439,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -452,6 +468,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -480,6 +497,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -508,6 +526,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -536,6 +555,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -564,6 +584,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -592,6 +613,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -620,6 +642,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -648,6 +671,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -676,6 +700,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -704,6 +729,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -732,6 +758,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -760,6 +787,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -788,6 +816,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stream/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stream/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stream/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -816,6 +845,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -844,6 +874,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-top/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-top/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-top/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-top/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -872,6 +903,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -900,6 +932,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -928,6 +961,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -956,6 +990,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -984,6 +1019,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1012,6 +1048,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1040,6 +1077,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1068,6 +1106,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq//commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq//commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq//commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq//commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1098,6 +1137,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-common/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-common/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-common/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-common/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1126,6 +1166,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-server/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-server/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-server/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-server/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1154,6 +1195,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1182,6 +1224,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1210,6 +1253,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1238,6 +1282,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1266,6 +1311,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1294,6 +1340,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1322,6 +1369,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1350,6 +1398,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1378,6 +1427,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-federation/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-federation/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1406,6 +1456,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1434,6 +1485,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1462,6 +1514,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1490,6 +1543,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1518,6 +1572,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1546,6 +1601,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1574,6 +1630,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1602,6 +1659,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1630,6 +1688,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1658,6 +1717,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1686,6 +1746,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1714,6 +1775,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1742,6 +1804,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1770,6 +1833,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1798,6 +1862,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1826,6 +1891,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1854,6 +1920,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1882,6 +1949,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stream/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stream/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stream/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1910,6 +1978,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1938,6 +2007,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-top/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-top/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-top/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-top/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1966,6 +2036,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -1994,6 +2065,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2022,6 +2094,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2050,6 +2123,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2078,6 +2152,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2106,6 +2181,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2134,6 +2210,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
@@ -2162,6 +2239,7 @@ Commits since `v3.9.0`:
 
 Commits since `v3.9.0`:
 
+* Point  credentials_obfuscation to hex 2.4.0 ([`f16b8720a3`](https://github.com/rabbitmq//commit/f16b8720a332a281536a7f2266acf0414974a4fd))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`c15d6ffe7b`](https://github.com/rabbitmq//commit/c15d6ffe7be0d199036d0fbd96a783ce9b4d5704))
 * Adjust bazel test timeouts ([`08cd8afb28`](https://github.com/rabbitmq//commit/08cd8afb2893a1c0ae855fd742fd6e4d868d2035))
 * Merge pull request #3239 from rabbitmq/some-sort-of-unicode-support-in-env-files ([`6fab76995f`](https://github.com/rabbitmq//commit/6fab76995f86a78c47eaf6e7940149fdf754b561))
