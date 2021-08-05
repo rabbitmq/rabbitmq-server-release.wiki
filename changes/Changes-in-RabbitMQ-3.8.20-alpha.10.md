@@ -4,6 +4,7 @@
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-common/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -52,6 +53,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-server/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-server/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-server/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-server/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -100,6 +102,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -148,6 +151,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -196,6 +200,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -244,6 +249,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -292,6 +298,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -340,6 +347,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -388,6 +396,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -436,6 +445,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -484,6 +494,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -532,6 +543,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -580,6 +592,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -628,6 +641,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -676,6 +690,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -724,6 +739,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -772,6 +788,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -820,6 +837,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -868,6 +886,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -916,6 +935,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -964,6 +984,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1012,6 +1033,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1060,6 +1082,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1108,6 +1131,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1156,6 +1180,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1204,6 +1229,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1252,6 +1278,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1300,6 +1327,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1348,6 +1376,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-top/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-top/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-top/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-top/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1396,6 +1425,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1444,6 +1474,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1492,6 +1523,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1540,6 +1572,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1588,6 +1621,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1636,6 +1670,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1684,6 +1719,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1732,6 +1768,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq//commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq//commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq//commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq//commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1782,6 +1819,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-common/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1830,6 +1868,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-server/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-server/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-server/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-server/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1878,6 +1917,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1926,6 +1966,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -1974,6 +2015,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2022,6 +2064,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2070,6 +2113,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2118,6 +2162,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2166,6 +2211,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2214,6 +2260,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2262,6 +2309,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2310,6 +2358,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2358,6 +2407,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2406,6 +2456,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2454,6 +2505,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2502,6 +2554,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2550,6 +2603,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2598,6 +2652,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2646,6 +2701,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2694,6 +2750,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2742,6 +2799,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2790,6 +2848,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2838,6 +2897,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2886,6 +2946,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2934,6 +2995,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -2982,6 +3044,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3030,6 +3093,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3078,6 +3142,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3126,6 +3191,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-top/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-top/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-top/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-top/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3174,6 +3240,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3222,6 +3289,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3270,6 +3338,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3318,6 +3387,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3366,6 +3436,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3414,6 +3485,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3462,6 +3534,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
@@ -3510,6 +3583,7 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`3abb206d7`](https://github.com/rabbitmq//commit/3abb206d7babba7fa536ab21ba400bcb8f4a57ef))
 * Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq//commit/410925be911e350139f4aa64f4bd7c44f005d659))
 * Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq//commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
 * Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq//commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
