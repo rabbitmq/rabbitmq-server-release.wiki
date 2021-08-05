@@ -4,6 +4,9 @@
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -49,6 +52,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-server/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-server/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-server/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-server/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-server/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -94,6 +100,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -139,6 +148,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -184,6 +196,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -229,6 +244,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -274,6 +292,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -319,6 +340,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -364,6 +388,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -409,6 +436,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -454,6 +484,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -499,6 +532,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -544,6 +580,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -589,6 +628,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -634,6 +676,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -679,6 +724,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -724,6 +772,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -769,6 +820,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -814,6 +868,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -859,6 +916,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -904,6 +964,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -949,6 +1012,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -994,6 +1060,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1039,6 +1108,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1084,6 +1156,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1129,6 +1204,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1174,6 +1252,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1219,6 +1300,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1264,6 +1348,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-top/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-top/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-top/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-top/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-top/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1309,6 +1396,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1354,6 +1444,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1399,6 +1492,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1444,6 +1540,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1489,6 +1588,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1534,6 +1636,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1579,6 +1684,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1624,6 +1732,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq//commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq//commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq//commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq//commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq//commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq//commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1671,6 +1782,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1716,6 +1830,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-server/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-server/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-server/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-server/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-server/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-server/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1761,6 +1878,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1806,6 +1926,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1851,6 +1974,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1896,6 +2022,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1941,6 +2070,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -1986,6 +2118,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2031,6 +2166,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2076,6 +2214,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2121,6 +2262,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2166,6 +2310,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2211,6 +2358,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2256,6 +2406,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2301,6 +2454,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2346,6 +2502,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2391,6 +2550,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2436,6 +2598,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2481,6 +2646,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2526,6 +2694,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2571,6 +2742,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2616,6 +2790,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2661,6 +2838,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2706,6 +2886,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2751,6 +2934,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2796,6 +2982,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2841,6 +3030,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2886,6 +3078,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2931,6 +3126,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-top/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-top/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-top/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-top/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-top/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-top/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -2976,6 +3174,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3021,6 +3222,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3066,6 +3270,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3111,6 +3318,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3156,6 +3366,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3201,6 +3414,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3246,6 +3462,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
@@ -3291,6 +3510,9 @@ Commits since `v3.8.19`:
 
 Commits since `v3.8.19`:
 
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`410925be9`](https://github.com/rabbitmq//commit/410925be911e350139f4aa64f4bd7c44f005d659))
+* Update rabbitmq.conf.example header ([`01ab9490b`](https://github.com/rabbitmq//commit/01ab9490b7e04785f4d7e00ecbfbacac14c3ac05))
+* Move release notes from rabbitmq/rabbitmq-website ([`08ab2d8d5`](https://github.com/rabbitmq//commit/08ab2d8d503731bc287f5b1502fbb78f2183dd0b))
 * Merge pull request #3247 from rabbitmq/add-rebar3_hex_to_auto-generated-rebar3-config ([`ef4ac4357`](https://github.com/rabbitmq//commit/ef4ac43578304fc8fd0d54b28c6f50b57c424c4f))
 * Adjust test timeouts in bazel ([`d7f05ffc4`](https://github.com/rabbitmq//commit/d7f05ffc49599c1a476f7f1bcda5e8510028e593))
 * Only run mixed version tests on release branches ([`4e9360e95`](https://github.com/rabbitmq//commit/4e9360e9562c8d404cf35ed43d52da53a39e8556))
