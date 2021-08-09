@@ -4,6 +4,11 @@
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-common/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-common/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-common/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-common/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-common/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-common/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-common/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-common/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -20,6 +25,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-server/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-server/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-server/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-server/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-server/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-server/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -36,6 +46,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -52,6 +67,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -68,6 +88,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -84,6 +109,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -100,6 +130,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -116,6 +151,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -132,6 +172,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -148,6 +193,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -164,6 +214,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-federation/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-federation/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-federation/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-federation/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-federation/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-federation/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -180,6 +235,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -196,6 +256,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -212,6 +277,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -228,6 +298,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -244,6 +319,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -260,6 +340,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -276,6 +361,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -292,6 +382,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -308,6 +403,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -324,6 +424,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -340,6 +445,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -356,6 +466,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -372,6 +487,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -388,6 +508,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-sharding/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -404,6 +529,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-shovel/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -420,6 +550,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -436,6 +571,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stomp/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -452,6 +592,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stream/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stream/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stream/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stream/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stream/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stream/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stream/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stream/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -468,6 +613,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -484,6 +634,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-top/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-top/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-top/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-top/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-top/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-top/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-top/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-top/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -500,6 +655,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-tracing/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -516,6 +676,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -532,6 +697,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -548,6 +718,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -564,6 +739,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -580,6 +760,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -596,6 +781,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -612,6 +802,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq//commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq//commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq//commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq//commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq//commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq//commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq//commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq//commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -630,6 +825,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-common/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-common/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-common/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-common/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-common/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-common/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-common/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-common/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -646,6 +846,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-server/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-server/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-server/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-server/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-server/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-server/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -662,6 +867,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -678,6 +888,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -694,6 +909,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -710,6 +930,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -726,6 +951,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -742,6 +972,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -758,6 +993,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -774,6 +1014,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -790,6 +1035,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-federation/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-federation/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-federation/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-federation/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-federation/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-federation/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -806,6 +1056,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -822,6 +1077,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -838,6 +1098,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -854,6 +1119,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -870,6 +1140,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -886,6 +1161,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -902,6 +1182,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -918,6 +1203,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -934,6 +1224,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -950,6 +1245,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -966,6 +1266,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -982,6 +1287,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -998,6 +1308,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1014,6 +1329,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-sharding/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1030,6 +1350,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-shovel/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1046,6 +1371,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1062,6 +1392,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stomp/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1078,6 +1413,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stream/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stream/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stream/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stream/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stream/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stream/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stream/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stream/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1094,6 +1434,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1110,6 +1455,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-top/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-top/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-top/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-top/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-top/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-top/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-top/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-top/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1126,6 +1476,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-tracing/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1142,6 +1497,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1158,6 +1518,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1174,6 +1539,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1190,6 +1560,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1206,6 +1581,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1222,6 +1602,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
@@ -1238,6 +1623,11 @@ Commits since `v3.9.1`:
 
 Commits since `v3.9.1`:
 
+* 3.9.2 release notes ([`9ed558ae6d`](https://github.com/rabbitmq//commit/9ed558ae6d85b96be945498c7269c9cd1e49f5bb))
+* Pin Osiris to 1.1.0 ([`1b4c614510`](https://github.com/rabbitmq//commit/1b4c61451006220aae03309e82458ee08041e3df))
+* Make test/development related makefile vars lazy ([`50b051bd13`](https://github.com/rabbitmq//commit/50b051bd13488c4342e277a8e360ddae3646ee8c))
+* Merge pull request #3266 from rabbitmq/mk-improve-rabbitmq-upgrade-drain-log-levels ([`dc3777f432`](https://github.com/rabbitmq//commit/dc3777f432684442ab122b60d1f24d1897476f89))
+* Merge pull request #3263 from rabbitmq/rabbitmq-server-3260 ([`cdb0a52775`](https://github.com/rabbitmq//commit/cdb0a5277513496ff419fd8f0744638d8444161c))
 * bump a test timeout ([`84597a2ed7`](https://github.com/rabbitmq//commit/84597a2ed71f120880722f4657f1264ca59277eb))
 * bazel test timeouts ([`253c04562f`](https://github.com/rabbitmq//commit/253c04562fcf2516a1ec7ad43ead6729420da204))
 * bazel test timeouts ([`cdc2e4553a`](https://github.com/rabbitmq//commit/cdc2e4553ad6b85e5264e7d0f25170806996da16))
