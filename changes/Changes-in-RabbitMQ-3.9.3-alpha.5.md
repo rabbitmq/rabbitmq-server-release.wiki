@@ -4,6 +4,8 @@
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-common/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-common/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-common/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-common/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-common/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -22,6 +24,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-server/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-server/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-server/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-server/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-server/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -40,6 +44,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -58,6 +64,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -76,6 +84,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -94,6 +104,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -112,6 +124,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -130,6 +144,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -148,6 +164,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -166,6 +184,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -184,6 +204,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-federation/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-federation/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-federation/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -202,6 +224,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -220,6 +244,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -238,6 +264,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -256,6 +284,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -274,6 +304,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -292,6 +324,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -310,6 +344,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -328,6 +364,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -346,6 +384,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -364,6 +404,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -382,6 +424,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -400,6 +444,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -418,6 +464,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -436,6 +484,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -454,6 +504,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -472,6 +524,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -490,6 +544,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -508,6 +564,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stream/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stream/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stream/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stream/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -526,6 +584,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -544,6 +604,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-top/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-top/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-top/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-top/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-top/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -562,6 +624,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -580,6 +644,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -598,6 +664,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -616,6 +684,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -634,6 +704,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -652,6 +724,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -670,6 +744,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -688,6 +764,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq//commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq//commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq//commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq//commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq//commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -708,6 +786,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-common/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-common/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-common/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-common/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-common/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -726,6 +806,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-server/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-server/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-server/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-server/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-server/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -744,6 +826,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -762,6 +846,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -780,6 +866,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -798,6 +886,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -816,6 +906,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -834,6 +926,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -852,6 +946,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -870,6 +966,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -888,6 +986,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-federation/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-federation/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-federation/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -906,6 +1006,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -924,6 +1026,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -942,6 +1046,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -960,6 +1066,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -978,6 +1086,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -996,6 +1106,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1014,6 +1126,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1032,6 +1146,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1050,6 +1166,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1068,6 +1186,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1086,6 +1206,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1104,6 +1226,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1122,6 +1246,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1140,6 +1266,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1158,6 +1286,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1176,6 +1306,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1194,6 +1326,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1212,6 +1346,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stream/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stream/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stream/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stream/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1230,6 +1366,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1248,6 +1386,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-top/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-top/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-top/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-top/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-top/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1266,6 +1406,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1284,6 +1426,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1302,6 +1446,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1320,6 +1466,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1338,6 +1486,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1356,6 +1506,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1374,6 +1526,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
@@ -1392,6 +1546,8 @@ Commits since `v3.9.2`:
 
 Commits since `v3.9.2`:
 
+* 3.9.3 release notes ([`2e3a35d816`](https://github.com/rabbitmq//commit/2e3a35d816a7c6f8ef6b08ec4c0a717c1b46aaf9))
+* Manually apply rabbitmq/rabbitmq-website#1241 by @lushndm ([`920888cec6`](https://github.com/rabbitmq//commit/920888cec6094a936185219f68c5ae00a6dd4854))
 * Logging: Use `:` as the separator in verbosity mapping ([`d5db73560d`](https://github.com/rabbitmq//commit/d5db73560dc6b1bae118f709ab0116563a3aa7ae))
 * Logging: Always represent Epoch-based timestamps as integers ([`d7a5e5ca75`](https://github.com/rabbitmq//commit/d7a5e5ca7549895b423a233a73002fc72887a374))
 * rabbit_boot_state: Wrap boot_state() type definition line ([`e945ff9c88`](https://github.com/rabbitmq//commit/e945ff9c88d9d886c2d11495140d1cdb52c20cb3))
