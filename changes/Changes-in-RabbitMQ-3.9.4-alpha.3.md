@@ -4,6 +4,7 @@
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-common/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -17,6 +18,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-server/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-server/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -30,6 +32,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -43,6 +46,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -56,6 +60,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -69,6 +74,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -82,6 +88,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -95,6 +102,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -108,6 +116,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -121,6 +130,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -134,6 +144,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-federation/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -147,6 +158,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -160,6 +172,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -173,6 +186,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -186,6 +200,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -199,6 +214,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -212,6 +228,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -225,6 +242,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -238,6 +256,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -251,6 +270,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -264,6 +284,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -277,6 +298,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -290,6 +312,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -303,6 +326,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -316,6 +340,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -329,6 +354,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -342,6 +368,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -355,6 +382,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -368,6 +396,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stream/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -381,6 +410,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -394,6 +424,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-top/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-top/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-top/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -407,6 +438,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -420,6 +452,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -433,6 +466,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -446,6 +480,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -459,6 +494,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -472,6 +508,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -485,6 +522,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -498,6 +536,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq//commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq//commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq//commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq//commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -513,6 +552,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-common/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -526,6 +566,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-server/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-server/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -539,6 +580,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -552,6 +594,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -565,6 +608,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -578,6 +622,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -591,6 +636,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -604,6 +650,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -617,6 +664,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -630,6 +678,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -643,6 +692,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-federation/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -656,6 +706,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -669,6 +720,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -682,6 +734,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -695,6 +748,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -708,6 +762,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -721,6 +776,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -734,6 +790,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -747,6 +804,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -760,6 +818,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -773,6 +832,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -786,6 +846,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -799,6 +860,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -812,6 +874,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -825,6 +888,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -838,6 +902,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -851,6 +916,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -864,6 +930,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -877,6 +944,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stream/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -890,6 +958,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -903,6 +972,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-top/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-top/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-top/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -916,6 +986,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -929,6 +1000,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -942,6 +1014,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -955,6 +1028,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -968,6 +1042,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -981,6 +1056,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -994,6 +1070,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c1596d074f2074997c9d3e973761185443a508db))
@@ -1007,6 +1084,7 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq//commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq//commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq//commit/5c924f19a8254e10a06807938b3fb55470b181a8))
 * Add support for $RABBITMQ_DEFAULT_{USER,PASS,VHOST} env vars ([`c1596d074f`](https://github.com/rabbitmq//commit/c1596d074f2074997c9d3e973761185443a508db))
