@@ -4,6 +4,9 @@
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -18,6 +21,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-server/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-server/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -32,6 +38,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -46,6 +55,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -60,6 +72,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -74,6 +89,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -88,6 +106,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -102,6 +123,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -116,6 +140,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -130,6 +157,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -144,6 +174,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -158,6 +191,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -172,6 +208,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -186,6 +225,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -200,6 +242,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -214,6 +259,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -228,6 +276,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -242,6 +293,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -256,6 +310,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -270,6 +327,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -284,6 +344,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -298,6 +361,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -312,6 +378,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -326,6 +395,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -340,6 +412,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -354,6 +429,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -368,6 +446,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -382,6 +463,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -396,6 +480,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -410,6 +497,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -424,6 +514,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-top/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-top/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-top/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-top/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-top/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -438,6 +531,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -452,6 +548,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -466,6 +565,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -480,6 +582,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -494,6 +599,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -508,6 +616,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -522,6 +633,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -536,6 +650,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq//commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq//commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq//commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq//commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq//commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq//commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -552,6 +669,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -566,6 +686,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-server/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-server/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -580,6 +703,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -594,6 +720,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -608,6 +737,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -622,6 +754,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -636,6 +771,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -650,6 +788,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -664,6 +805,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -678,6 +822,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -692,6 +839,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -706,6 +856,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -720,6 +873,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -734,6 +890,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -748,6 +907,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -762,6 +924,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -776,6 +941,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -790,6 +958,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -804,6 +975,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -818,6 +992,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -832,6 +1009,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -846,6 +1026,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -860,6 +1043,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -874,6 +1060,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -888,6 +1077,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -902,6 +1094,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -916,6 +1111,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -930,6 +1128,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -944,6 +1145,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -958,6 +1162,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -972,6 +1179,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-top/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-top/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-top/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-top/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-top/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-top/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -986,6 +1196,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1000,6 +1213,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1014,6 +1230,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1028,6 +1247,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1042,6 +1264,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1056,6 +1281,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1070,6 +1298,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5c924f19a8254e10a06807938b3fb55470b181a8))
@@ -1084,6 +1315,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq//commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
+* Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq//commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
+* Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq//commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
 * Initial 3.9.4 release notes ([`96fa8bf57e`](https://github.com/rabbitmq//commit/96fa8bf57ebdc9353789cc1c975649cbdbd50342))
 * Log a warning when Erlang cookie is overriden using an env variable ([`cd3f6e44fa`](https://github.com/rabbitmq//commit/cd3f6e44faf93f6197f9d08e7d887dc7e1192638))
 * Add support for $RABBITMQ_ERLANG_COOKIE env var ([`5c924f19a8`](https://github.com/rabbitmq//commit/5c924f19a8254e10a06807938b3fb55470b181a8))
