@@ -4,6 +4,9 @@
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-common/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-common/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -21,6 +24,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-server/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-server/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-server/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -38,6 +44,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -55,6 +64,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -72,6 +84,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -89,6 +104,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -106,6 +124,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -123,6 +144,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -140,6 +164,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -157,6 +184,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -174,6 +204,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-federation/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-federation/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -191,6 +224,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -208,6 +244,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -225,6 +264,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -242,6 +284,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -259,6 +304,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -276,6 +324,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -293,6 +344,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -310,6 +364,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -327,6 +384,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -344,6 +404,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -361,6 +424,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -378,6 +444,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -395,6 +464,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -412,6 +484,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -429,6 +504,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -446,6 +524,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -463,6 +544,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -480,6 +564,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stream/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stream/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -497,6 +584,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -514,6 +604,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-top/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-top/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-top/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-top/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-top/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -531,6 +624,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -548,6 +644,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -565,6 +664,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -582,6 +684,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -599,6 +704,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -616,6 +724,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -633,6 +744,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -650,6 +764,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq//commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq//commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq//commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq//commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq//commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq//commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -669,6 +786,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-common/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-common/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -686,6 +806,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-server/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-server/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-server/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -703,6 +826,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -720,6 +846,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -737,6 +866,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -754,6 +886,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -771,6 +906,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -788,6 +926,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -805,6 +946,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -822,6 +966,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -839,6 +986,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-federation/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-federation/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -856,6 +1006,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -873,6 +1026,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -890,6 +1046,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -907,6 +1066,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -924,6 +1086,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -941,6 +1106,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -958,6 +1126,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -975,6 +1146,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -992,6 +1166,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1009,6 +1186,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1026,6 +1206,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1043,6 +1226,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1060,6 +1246,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1077,6 +1266,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1094,6 +1286,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1111,6 +1306,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1128,6 +1326,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1145,6 +1346,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stream/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stream/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1162,6 +1366,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1179,6 +1386,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-top/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-top/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-top/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-top/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-top/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1196,6 +1406,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1213,6 +1426,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1230,6 +1446,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1247,6 +1466,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1264,6 +1486,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1281,6 +1506,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1298,6 +1526,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
@@ -1315,6 +1546,9 @@ Commits since `v3.9.3`:
 
 Commits since `v3.9.3`:
 
+* 3.9.4 release notes wording ([`d60ec76443`](https://github.com/rabbitmq//commit/d60ec76443a3c429aac4d097018da25ed5858257))
+* Introduce TLS-related rabbitmq.conf settings for definition import ([`fb0a7f64ce`](https://github.com/rabbitmq//commit/fb0a7f64ce4b053ae6e6f05405c4a10b43b18b7c))
+* Refactor definition import to allow for arbitrary sources ([`3506ca4860`](https://github.com/rabbitmq//commit/3506ca4860c1f9865e61a052bce6758c93ca0413))
 * Change metric names in release notes too ([`3e39601b2c`](https://github.com/rabbitmq//commit/3e39601b2c66999f24d616ab4cea9f5c9b6e7376))
 * Prometheus: alarm-related metric naming ([`d7487e1ba5`](https://github.com/rabbitmq//commit/d7487e1ba5cc942ddc54ff47e8177b064259d539))
 * Add alarms prometheus collector. ([`22446b6048`](https://github.com/rabbitmq//commit/22446b60486fb28f73c4bbde34fce3fed2eae67e))
