@@ -4,6 +4,12 @@
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-common/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-common/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-common/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-common/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-common/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-common/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-common/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-common/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -17,6 +23,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-server/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-server/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-server/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-server/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-server/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-server/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-server/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -30,6 +42,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -43,6 +61,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -56,6 +80,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -69,6 +99,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -82,6 +118,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -95,6 +137,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -108,6 +156,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -121,6 +175,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -134,6 +194,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-federation/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-federation/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-federation/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-federation/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-federation/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -147,6 +213,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -160,6 +232,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -173,6 +251,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -186,6 +270,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -199,6 +289,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -212,6 +308,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -225,6 +327,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -238,6 +346,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -251,6 +365,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -264,6 +384,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -277,6 +403,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -290,6 +422,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -303,6 +441,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -316,6 +460,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -329,6 +479,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -342,6 +498,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -355,6 +517,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -368,6 +536,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stream/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stream/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stream/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stream/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stream/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stream/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -381,6 +555,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -394,6 +574,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-top/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-top/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-top/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-top/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-top/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-top/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-top/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-top/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -407,6 +593,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -420,6 +612,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -433,6 +631,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -446,6 +650,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -459,6 +669,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -472,6 +688,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -485,6 +707,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -498,6 +726,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq//commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq//commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq//commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq//commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq//commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq//commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq//commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq//commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq//commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -513,6 +747,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-common/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-common/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-common/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-common/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-common/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-common/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-common/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-common/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-common/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -526,6 +766,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-server/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-server/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-server/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-server/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-server/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-server/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-server/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-server/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -539,6 +785,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -552,6 +804,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -565,6 +823,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -578,6 +842,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -591,6 +861,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -604,6 +880,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -617,6 +899,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -630,6 +918,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -643,6 +937,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-federation/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-federation/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-federation/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-federation/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-federation/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-federation/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -656,6 +956,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -669,6 +975,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -682,6 +994,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -695,6 +1013,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -708,6 +1032,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -721,6 +1051,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -734,6 +1070,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -747,6 +1089,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -760,6 +1108,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -773,6 +1127,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -786,6 +1146,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -799,6 +1165,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -812,6 +1184,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -825,6 +1203,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -838,6 +1222,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -851,6 +1241,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -864,6 +1260,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -877,6 +1279,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stream/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stream/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stream/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stream/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stream/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stream/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stream/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stream/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -890,6 +1298,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -903,6 +1317,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-top/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-top/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-top/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-top/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-top/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-top/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-top/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-top/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-top/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -916,6 +1336,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -929,6 +1355,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -942,6 +1374,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -955,6 +1393,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -968,6 +1412,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -981,6 +1431,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -994,6 +1450,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
@@ -1007,6 +1469,12 @@ Commits since `v3.9.4`:
 
 Commits since `v3.9.4`:
 
+* rabbit_vhost: introduce all_tagged_with/1 ([`3ae354ba5d`](https://github.com/rabbitmq//commit/3ae354ba5dc768b08fbafd5055f4015dd7baeea6))
+* Exclude roundtrip definition import cases from mixed version runs ([`7f271ae60b`](https://github.com/rabbitmq//commit/7f271ae60b1335cc534fd93cd7ef2a74934fde24))
+* Exclude the #3333 test case from mixed version runs ([`b76fbc3da0`](https://github.com/rabbitmq//commit/b76fbc3da0405452dc35f45fa536713ed76c179e))
+* Unlink spawned processes once we're done ([`3a6a07e33e`](https://github.com/rabbitmq//commit/3a6a07e33ea1cd0354f2ab0407ece861cbb7cfd8))
+* Commit definition import case16 file ([`3aaf8b8d0f`](https://github.com/rabbitmq//commit/3aaf8b8d0f6aac9b46a08b57f84773ed30e53f34))
+* Definition import: correctly import vhost metadata ([`c3f565a123`](https://github.com/rabbitmq//commit/c3f565a123dd65a65da3d8a78156beb8db38380d))
 * Update a mock expectation ([`bbc0cad243`](https://github.com/rabbitmq//commit/bbc0cad243ee360b2ec5f90e992693e3de064eb8))
 * rabbitmq_aws: drop trailing dot in some log messages ([`a810ee2c83`](https://github.com/rabbitmq//commit/a810ee2c83c35b26bbbaccd643cb551067df44dc))
 * Started using function heads ([`c2558bccfd`](https://github.com/rabbitmq//commit/c2558bccfd3490bc097fd9c4ac4274a2544264ce))
